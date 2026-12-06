@@ -1,8 +1,0 @@
-{
-  "name": "zayrox-anime",
-  "version": "1.0.0",
-  "scripts": {
-    "build": "echo 'Build completed'",
-    "dev": "echo 'Development'"
-  }
-}
